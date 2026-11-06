@@ -8,7 +8,15 @@ Cette carte combine Un gestion d'alimentation et une CPU.
 Elle est alimenté de l'extérieur en 12VDC. 
 Elle génére du 5VDC pour le BUS et du 3.3VDC pour la CPU.
 Elle peut transferer le 12VDC au BUS puissance.
-La CPU peut être un ESP32 (version à choisir) ou un teensy (version à choisir).
+La CPU peut être un ESP32-S3 ou un teensy (version à choisir).
+
+## connectivité externe
+
+- Modbus
+- Comunication maquette modulaire
+- Tunnel pour protocole interne
+- Wifi (si ESP32)
+- Bluetooth (si ESP32)
 
 ## Mécanique
 
@@ -18,7 +26,15 @@ La CPU peut être un ESP32 (version à choisir) ou un teensy (version à choisir
 
 ## MCU
 
-Potentiellement ESP32-S3
+ESP32-S3
+
+# connectivité
+
+- Wifi
+- Bluetooth
+- Modbus
+- Comunication maquette modulaire
+- Tunnel pour protocole interne
 
 # Carte Extension
 
@@ -167,3 +183,25 @@ avoir un groupe de potentiellement 127 ou 256 "registre" qui peuvent être lu ou
 |32|16|typiquement, un registre par pin pour analog ou pour PWM|
 |48|16|typiquement, un registre par pin pour analog ou pour PWM|
 |64|64 ou 192|divers|
+
+# Communication interne
+
+À définir
+
+# I/O déportée
+
+Si l'automate dois desservir plusieurs endroits, les I/O déportée peuvent être utilisée
+
+Une carte de déport est placée au bout de la chaine des cartes d'extension locales.
+
+Une carte pour I/O déportée est placées au début de la chaine des cartes d'extension distantes. 
+
+Les 2 cartes sont reliées par une connexion RS-485 (ful ou half duplex à définir). Elles servent simplement de tunnel au bus de communication interne.
+
+La carte pour I/O déportée sert aussi à l'alimentation du bloc d'I/O déporté.
+
+# Communication entre les automates
+
+Les cartes de communication et les cartes CPU implémente modbus. 
+
+Cela permet de reliée plusieurs automates entre eux
