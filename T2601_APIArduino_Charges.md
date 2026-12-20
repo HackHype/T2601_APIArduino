@@ -8,7 +8,15 @@ Cette carte combine Un gestion d'alimentation et une CPU.
 Elle est alimenté de l'extérieur en 12VDC.
 Elle génére du 5VDC pour le BUS et du 3.3VDC pour la CPU.
 Elle peut transferer le 12VDC au BUS puissance.
-La CPU peut être un ESP32 (version à choisir) ou un teensy (version à choisir).
+La CPU peut être un ESP32-S3 ou un teensy (version à choisir).
+
+## connectivité externe
+
+- Modbus
+- Comunication maquette modulaire
+- Tunnel pour protocole interne
+- Wifi (si ESP32)
+- Bluetooth (si ESP32)
 
 ## Mécanique
 
@@ -18,7 +26,15 @@ La CPU peut être un ESP32 (version à choisir) ou un teensy (version à choisir
 
 ## MCU
 
-Potentiellement ESP32-S3
+ESP32-S3
+
+# connectivité
+
+- Wifi
+- Bluetooth
+- Modbus
+- Comunication maquette modulaire
+- Tunnel pour protocole interne
 
 # Carte Extensiond
 
