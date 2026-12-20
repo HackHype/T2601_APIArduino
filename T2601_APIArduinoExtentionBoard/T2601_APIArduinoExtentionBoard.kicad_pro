@@ -840,7 +840,7 @@
         "uuid": "ff48760a-7750-46de-b467-7e55c22e4653"
       }
     ],
-    "used_designators": "JP15",
+    "used_designators": "H1-4,JP1-9,JP15,U1,D1-28,#PWR1-88,C1-7,R1-27,J1-14,S1,TP1-3,X1",
     "variants": []
   },
   "sheets": [

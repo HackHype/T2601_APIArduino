@@ -4,8 +4,8 @@
 
 ## Généralité
 
-Cette carte combine Un gestion d'alimentation et une CPU. 
-Elle est alimenté de l'extérieur en 12VDC. 
+Cette carte combine Un gestion d'alimentation et une CPU.
+Elle est alimenté de l'extérieur en 12VDC.
 Elle génére du 5VDC pour le BUS et du 3.3VDC pour la CPU.
 Elle peut transferer le 12VDC au BUS puissance.
 La CPU peut être un ESP32-S3 ou un teensy (version à choisir).
@@ -36,7 +36,7 @@ ESP32-S3
 - Comunication maquette modulaire
 - Tunnel pour protocole interne
 
-# Carte Extension
+# Carte Extensiond
 
 ## Généralité
 
@@ -64,48 +64,60 @@ Led vertes sur chacune des alimentations
 Led jaune sur pin prog  
 Led jaune sur RX TX  
 Led vertes sur chacune des I/O  
-Led rouge sur la dernière broche libre de l’arduino
+Led rouge sur la dernière broche libre de l'Arduino
+
+
+
+## Organisation Plans
+
+Top : Signal
+
+in1 : GND
+
+in2 : +5V/+12V
+
+Bottom : GND/GND\_PWR
 
 ## Pinout µc
 
 |Pin|Fonction|Utilisation|
 |-|-|-|
-|1 |PWM        |Mezz 1 (PWM)|
-|2 |           |led (couleur à définir) + generale debug pin|
-|3 |SDA +      |led (couleur à définir)|
-|4 |VCC        |Alimentation|
-|5 |GND        |Alimentation|
-|6 |SCL        |led (couleur à définir)|
-|7 |XTAL1      |Crystal|
-|8 |XTAL2      |Crystal|
-|9 |PWM        |Mezz 1 (PWM)|
-|10|PWM AIN0   |Mezz 1 (PWM)|
-|11|AIN1       |Mezz 1|
-|12|           |Mezz 1|
-|13|PWM        |Mezz 1 (PWM)|
-|14|PWM SS     |Mezz 1 (PWM)|
+|1|PWM|Mezz 1 (PWM)|
+|2||led (couleur à définir) + generale debug pin|
+|3|SDA +|led (couleur à définir)|
+|4|VCC|Alimentation|
+|5|GND|Alimentation|
+|6|SCL|led (couleur à définir)|
+|7|XTAL1|Crystal|
+|8|XTAL2|Crystal|
+|9|PWM|Mezz 1 (PWM)|
+|10|PWM AIN0|Mezz 1 (PWM)|
+|11|AIN1|Mezz 1|
+|12||Mezz 1|
+|13|PWM|Mezz 1 (PWM)|
+|14|PWM SS|Mezz 1 (PWM)|
 |15|MOSI TXD1 +|Programmation|
-|16|MISO RXD1  |Programmation|
-|17|SCK        |Programmation|
-|18|AVCC       |Alimentation|
-|19|ADC6 SS1   |Mezz 2 (Analog)|
-|20|AREF       |Alimentation|
-|21|GND        |Alimentation|
-|22|ADC7 MOSI1 |Mezz 2 (Analog)|
-|23|ADC0 MISO1 |Mezz 2 (Analog)|
-|24|ADC1 SCK1  |Mezz 2 (Analog)|
-|25|ADC2       |Mezz 2 (Analog)|
-|26|ADC3       |Mezz 2 (Analog)|
-|27|ADC4 SDA   |Mezz 2 (Analog)|
-|28|ADC5 SCL   |Mezz 2 (Analog)|
+|16|MISO RXD1|Programmation|
+|17|SCK|Programmation|
+|18|AVCC|Alimentation|
+|19|ADC6 SS1|Mezz 2 (Analog)|
+|20|AREF|Alimentation|
+|21|GND|Alimentation|
+|22|ADC7 MOSI1|Mezz 2 (Analog)|
+|23|ADC0 MISO1|Mezz 2 (Analog)|
+|24|ADC1 SCK1|Mezz 2 (Analog)|
+|25|ADC2|Mezz 2 (Analog)|
+|26|ADC3|Mezz 2 (Analog)|
+|27|ADC4 SDA|Mezz 2 (Analog)|
+|28|ADC5 SCL|Mezz 2 (Analog)|
 |29|Reset||
-|30|RXD PWM    |Communication|
-|31|TXD PWM    |Communication|
-|32|PWM +      |Mezz 1 (PWM)|
+|30|RXD PWM|Communication|
+|31|TXD PWM|Communication|
+|32|PWM +|Mezz 1 (PWM)|
 
-_+ : d'autre fonction sont disponibles mais pas utilisées_
+*+ : d'autre fonction sont disponibles mais pas utilisées*
 
-_les interruptions ne sont pas notées dans les fonctions_
+*les interruptions ne sont pas notées dans les fonctions*
 
 ## Mécanique
 
@@ -184,24 +196,5 @@ avoir un groupe de potentiellement 127 ou 256 "registre" qui peuvent être lu ou
 |48|16|typiquement, un registre par pin pour analog ou pour PWM|
 |64|64 ou 192|divers|
 
-# Communication interne
 
-À définir
 
-# I/O déportée
-
-Si l'automate dois desservir plusieurs endroits, les I/O déportée peuvent être utilisée
-
-Une carte de déport est placée au bout de la chaine des cartes d'extension locales.
-
-Une carte pour I/O déportée est placées au début de la chaine des cartes d'extension distantes. 
-
-Les 2 cartes sont reliées par une connexion RS-485 (ful ou half duplex à définir). Elles servent simplement de tunnel au bus de communication interne.
-
-La carte pour I/O déportée sert aussi à l'alimentation du bloc d'I/O déporté.
-
-# Communication entre les automates
-
-Les cartes de communication et les cartes CPU implémente modbus. 
-
-Cela permet de reliée plusieurs automates entre eux

@@ -1728,7 +1728,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "2deabdd8-f2a8-4072-acde-c590e8ae6323")
-		(property "Reference" "#PWR0182"
+		(property "Reference" "#PWR047"
 			(at 119.38 85.09 0)
 			(hide yes)
 			(show_name no)
@@ -1788,7 +1788,7 @@
 		(instances
 			(project "T2601_APIArduinoExtentionBoard"
 				(path "/ff48760a-7750-46de-b467-7e55c22e4653/fede4c36-00cc-4d3d-b71c-5243ba232202/24664caa-e0c0-4ea4-b2a3-fac74f670bd6"
-					(reference "#PWR0182")
+					(reference "#PWR047")
 					(unit 1)
 				)
 			)
@@ -1806,7 +1806,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "3a23d7dd-3d95-4215-8e10-9cb753bbef4f")
-		(property "Reference" "R51"
+		(property "Reference" "R22"
 			(at 176.53 87.6299 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2056,7 +2056,7 @@
 		(instances
 			(project "T2601_APIArduinoExtentionBoard"
 				(path "/ff48760a-7750-46de-b467-7e55c22e4653/fede4c36-00cc-4d3d-b71c-5243ba232202/24664caa-e0c0-4ea4-b2a3-fac74f670bd6"
-					(reference "R51")
+					(reference "R22")
 					(unit 1)
 				)
 			)
@@ -2074,7 +2074,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "451e8feb-6b78-4a2d-9419-b6cb3b71b0a1")
-		(property "Reference" "R53"
+		(property "Reference" "R23"
 			(at 186.69 87.6299 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2324,7 +2324,7 @@
 		(instances
 			(project "T2601_APIArduinoExtentionBoard"
 				(path "/ff48760a-7750-46de-b467-7e55c22e4653/fede4c36-00cc-4d3d-b71c-5243ba232202/24664caa-e0c0-4ea4-b2a3-fac74f670bd6"
-					(reference "R53")
+					(reference "R23")
 					(unit 1)
 				)
 			)
@@ -2342,7 +2342,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "45261fb4-a10b-4d4d-b42c-d313bf0df52b")
-		(property "Reference" "D54"
+		(property "Reference" "D24"
 			(at 186.69 93.8846 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2516,7 +2516,7 @@
 		(instances
 			(project "T2601_APIArduinoExtentionBoard"
 				(path "/ff48760a-7750-46de-b467-7e55c22e4653/fede4c36-00cc-4d3d-b71c-5243ba232202/24664caa-e0c0-4ea4-b2a3-fac74f670bd6"
-					(reference "D54")
+					(reference "D24")
 					(unit 1)
 				)
 			)
@@ -2533,7 +2533,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "46b1b45d-354b-4b0d-a83e-6cb5fb98cc1c")
-		(property "Reference" "J28"
+		(property "Reference" "J10"
 			(at 136.144 100.838 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2607,7 +2607,7 @@
 		(instances
 			(project "T2601_APIArduinoExtentionBoard"
 				(path "/ff48760a-7750-46de-b467-7e55c22e4653/fede4c36-00cc-4d3d-b71c-5243ba232202/24664caa-e0c0-4ea4-b2a3-fac74f670bd6"
-					(reference "J28")
+					(reference "J10")
 					(unit 1)
 				)
 			)
@@ -2625,7 +2625,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "4eadf2b1-c374-4d8f-b21b-5e7196da9035")
-		(property "Reference" "D52"
+		(property "Reference" "D23"
 			(at 176.53 93.8846 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2799,7 +2799,7 @@
 		(instances
 			(project "T2601_APIArduinoExtentionBoard"
 				(path "/ff48760a-7750-46de-b467-7e55c22e4653/fede4c36-00cc-4d3d-b71c-5243ba232202/24664caa-e0c0-4ea4-b2a3-fac74f670bd6"
-					(reference "D52")
+					(reference "D23")
 					(unit 1)
 				)
 			)
@@ -2817,7 +2817,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "5e78a2d1-e408-4e49-a82b-ff7b99edfacf")
-		(property "Reference" "#PWR0181"
+		(property "Reference" "#PWR046"
 			(at 118.11 105.41 0)
 			(hide yes)
 			(show_name no)
@@ -2877,7 +2877,7 @@
 		(instances
 			(project "T2601_APIArduinoExtentionBoard"
 				(path "/ff48760a-7750-46de-b467-7e55c22e4653/fede4c36-00cc-4d3d-b71c-5243ba232202/24664caa-e0c0-4ea4-b2a3-fac74f670bd6"
-					(reference "#PWR0181")
+					(reference "#PWR046")
 					(unit 1)
 				)
 			)
@@ -2895,7 +2895,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "afd48305-66e1-484d-8613-a39f6b66ad7f")
-		(property "Reference" "D55"
+		(property "Reference" "D22"
 			(at 121.92 83.5024 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2959,7 +2959,7 @@
 		(instances
 			(project "T2601_APIArduinoExtentionBoard"
 				(path "/ff48760a-7750-46de-b467-7e55c22e4653/fede4c36-00cc-4d3d-b71c-5243ba232202/24664caa-e0c0-4ea4-b2a3-fac74f670bd6"
-					(reference "D55")
+					(reference "D22")
 					(unit 1)
 				)
 			)
@@ -2977,7 +2977,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "ba61cd48-b1b6-4ded-a62d-b8b5b18d18e2")
-		(property "Reference" "#PWR0180"
+		(property "Reference" "#PWR049"
 			(at 184.15 105.41 0)
 			(hide yes)
 			(show_name no)
@@ -3037,7 +3037,7 @@
 		(instances
 			(project "T2601_APIArduinoExtentionBoard"
 				(path "/ff48760a-7750-46de-b467-7e55c22e4653/fede4c36-00cc-4d3d-b71c-5243ba232202/24664caa-e0c0-4ea4-b2a3-fac74f670bd6"
-					(reference "#PWR0180")
+					(reference "#PWR049")
 					(unit 1)
 				)
 			)
@@ -3055,7 +3055,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "ed510b00-5351-4c8d-82fb-abca92afd2b6")
-		(property "Reference" "#PWR0178"
+		(property "Reference" "#PWR048"
 			(at 173.99 105.41 0)
 			(hide yes)
 			(show_name no)
@@ -3115,7 +3115,7 @@
 		(instances
 			(project "T2601_APIArduinoExtentionBoard"
 				(path "/ff48760a-7750-46de-b467-7e55c22e4653/fede4c36-00cc-4d3d-b71c-5243ba232202/24664caa-e0c0-4ea4-b2a3-fac74f670bd6"
-					(reference "#PWR0178")
+					(reference "#PWR048")
 					(unit 1)
 				)
 			)
