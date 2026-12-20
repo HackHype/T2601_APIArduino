@@ -1,5 +1,17 @@
 # T2601 API Arduino
 
+## mécanique
+
+dimension PCB :
+
+hauteur 90 mm  
+largeur par pas de 30 mm
+
+*pour les carte de 30mm de large prévoir un maintient sur les supports car la carte n'a qu'une ligne de vis*
+
+vis :
+depuis le bord de référence 15 mm et par pas de 30 mm
+
 # Alimentation + CPU
 
 ## Généralité
